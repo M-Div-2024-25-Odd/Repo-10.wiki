@@ -26,9 +26,22 @@ Concept Designs:
 ![Screenshot 2024-10-24 105507](https://github.com/user-attachments/assets/0117541d-86c8-44cb-a576-a9624be389db)
 
 
+
   |   | CONCEPT DESIGN
 -- | -- | --
-Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
+Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+1 | Feeding Mechanism | Top feed | Side feed | Bundle feed | coin feed
+1 | Movement of Banknotes | Roller system | vaccum system | vaccum system | Conveyor belt
+3 | Sorting | Denomination | Value | Denomination | value
+4 | Sensors | Uv light sensor | IR sensor | Magnetic | IR sensors
+5 | Display | Touch screen | LED | Touch screen | touch screen
+6 | Alerting | display on the screen | beep | red bulb | notification
+7 | Motors | DC motor | DC motor | DC motor | DC motor
+
+
+Function Tree:
+![Screenshot 2024-10-24 063947](https://github.com/user-attachments/assets/5e973c03-7b90-4b0c-a956-ae6ec07bc84f)
+
 
 
 
