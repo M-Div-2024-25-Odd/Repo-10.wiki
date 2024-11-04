@@ -8,6 +8,8 @@ Activity-1
  
 
 Morphological chart:
+![image](https://github.com/user-attachments/assets/f36c94c7-fcd7-4a30-b977-6cacfa15ee7a)
+
 
 Concept Design:
 |Serial No.| Subfunctions| Concept 1| Cpncept 2| Concept 3|
