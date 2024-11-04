@@ -1,4 +1,5 @@
 Functional Clustering:
+![Screenshot 2024-11-04 132505](https://github.com/user-attachments/assets/51484cfb-210d-4099-97a5-a72be37fa267)
 
 
 Activity 2.2: Subsystem List:
