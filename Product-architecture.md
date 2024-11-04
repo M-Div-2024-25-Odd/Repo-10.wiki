@@ -8,7 +8,7 @@ Activity 2.2: Subsystem List:
 |2|Sorting|
 |3|Counting|
 
-Activity 2.3: Interaction 
+Activity 2.3: Interaction Details
 
 
 Subsystem 1 | Subsystem 2 | Subsystem 3
