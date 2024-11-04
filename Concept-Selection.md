@@ -21,21 +21,21 @@ Score (-) |   | 5 | 18 | --
 Total |   | 40 | 11 | 35
 
 Task-3 Justifications for the scores given
-Design No. | Objective | Score Allocated |  
--- | -- | -- | --
-1 | Security |   |  
-Ease of Use |   |  
-Portability |   |  
-Versatility |   |  
-Accuracy |   |  
-2 | Security |   |  
-Ease of Use |   |  
-Portability |   |  
-Versatility |   |  
-Accuracy |   |  
-3 | Security | DATUM | As reference
-Ease of Use | DATUM | As reference
-Portability | DATUM | As reference
-Versatility | DATUM | As reference
+|Design No. | Objective | Score Allocated |  
+|-- | -- | -- | --|
+|1 | Security | + | Safety is more compared to datum
+||Ease of Use | ++ | More efficiency in work
+||Portability | _ | Heavy enough for portability
+||Versatility | ++ | More compared to datum
+||Accuracy | + | more comapred to datum
+|2 | Security | + | enables sufficient security
+||Ease of Use | + | Easy to handle
+||Portability | -- | very less compared to datum
+||Versatility | ++ | More compared to datum
+||Accuracy | - | chances of miscount
+|3 | Security | DATUM | As reference
+||Ease of Use | DATUM | As reference
+||Portability | DATUM | As reference
+||Versatility | DATUM | As reference
 Accuracy | DATUM | As reference
 
