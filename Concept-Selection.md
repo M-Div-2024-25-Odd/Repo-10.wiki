@@ -20,6 +20,19 @@ Score(+) |   | 35 | 45 | --
 Score (-) |   | 10 | 5 | --
 Total |   | 35 | 40 | 35
 
+Concept 1:
+![Screenshot 2024-11-06 084820](https://github.com/user-attachments/assets/1537a2f2-071b-4774-8118-29b4f3da3cb7)
+
+
+Concept 2:
+
+![Screenshot 2024-11-06 085010](https://github.com/user-attachments/assets/4b5a8da8-0e75-4f68-89a9-d850af4a3d83)
+
+Concept 3:
+
+![image](https://github.com/user-attachments/assets/27639f8a-606d-49ee-a71e-8706b2a04457)
+
+
 
 Task-3 Justifications for the scores given
 |Design No. | Objective | Score Allocated |  
